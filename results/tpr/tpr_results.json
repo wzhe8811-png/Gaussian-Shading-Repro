@@ -1,0 +1,157 @@
+{
+  "summary": {
+    "method": "Gaussian Shading (CVPR 2024)",
+    "experiment": "真阳性率：论文默认设定生成带水印图（通用prompt，非哈工程主题）",
+    "num_images": 20,
+    "tau_onebit": 0.6484375,
+    "tau_bits": 0.71484375,
+    "tpr_onebit": 1.0,
+    "tpr_bits": 1.0,
+    "mean_correct": 1.0,
+    "std_correct": 0.0,
+    "channel_copy": 1,
+    "hw_copy": 8
+  },
+  "results": [
+    {
+      "i": 0,
+      "prompt": "a photo of a cat sitting on a wooden chair",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 1,
+      "prompt": "a beautiful sunset over the ocean",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 2,
+      "prompt": "a red sports car on a city street at night",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 3,
+      "prompt": "a snowy mountain landscape under blue sky",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 4,
+      "prompt": "a cup of coffee on a table near a window",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 5,
+      "prompt": "an ancient castle surrounded by green forest",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 6,
+      "prompt": "a modern skyscraper in a busy downtown",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 7,
+      "prompt": "a yellow flower blooming in a garden",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 8,
+      "prompt": "a small boat floating on a calm lake",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 9,
+      "prompt": "a person riding a bicycle in a park",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 10,
+      "prompt": "a photo of a cat sitting on a wooden chair",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 11,
+      "prompt": "a beautiful sunset over the ocean",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 12,
+      "prompt": "a red sports car on a city street at night",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 13,
+      "prompt": "a snowy mountain landscape under blue sky",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 14,
+      "prompt": "a cup of coffee on a table near a window",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 15,
+      "prompt": "an ancient castle surrounded by green forest",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 16,
+      "prompt": "a modern skyscraper in a busy downtown",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 17,
+      "prompt": "a yellow flower blooming in a garden",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 18,
+      "prompt": "a small boat floating on a calm lake",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    },
+    {
+      "i": 19,
+      "prompt": "a person riding a bicycle in a park",
+      "correct": 1.0,
+      "fp_onebit": true,
+      "fp_bits": true
+    }
+  ]
+}
