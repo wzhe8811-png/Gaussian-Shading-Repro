@@ -1,0 +1,1105 @@
+{
+  "summary": {
+    "method": "Gaussian Shading (CVPR 2024)",
+    "experiment": "误报率测试：哈工程真实照片作为无水印负样本",
+    "num_photos": 40,
+    "trials_per_photo": 3,
+    "total_tests": 120,
+    "target_fpr": 1e-06,
+    "tau_onebit": 0.6484375,
+    "tau_bits": 0.71484375,
+    "fp_onebit": 0,
+    "fp_bits": 0,
+    "empirical_fpr_onebit": 0.0,
+    "empirical_fpr_bits": 0.0,
+    "binom_pvalue_onebit": 1.0,
+    "binom_pvalue_bits": 1.0,
+    "marklength": 256,
+    "channel_copy": 1,
+    "hw_copy": 8,
+    "inversion_steps": 50,
+    "model_path": "D:/信息安全技术/.cache/modelscope/stable-diffusion-2-1-base"
+  },
+  "results": [
+    {
+      "photo": "heu_001.jpg",
+      "trial": 0,
+      "correct": 0.55859,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_001.jpg",
+      "trial": 1,
+      "correct": 0.49609,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_001.jpg",
+      "trial": 2,
+      "correct": 0.49609,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_002.jpg",
+      "trial": 0,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_002.jpg",
+      "trial": 1,
+      "correct": 0.47266,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_002.jpg",
+      "trial": 2,
+      "correct": 0.54297,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_003.jpg",
+      "trial": 0,
+      "correct": 0.50391,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_003.jpg",
+      "trial": 1,
+      "correct": 0.48047,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_003.jpg",
+      "trial": 2,
+      "correct": 0.44922,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_004.jpg",
+      "trial": 0,
+      "correct": 0.4375,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_004.jpg",
+      "trial": 1,
+      "correct": 0.46484,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_004.jpg",
+      "trial": 2,
+      "correct": 0.48438,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_005.jpg",
+      "trial": 0,
+      "correct": 0.5,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_005.jpg",
+      "trial": 1,
+      "correct": 0.54297,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_005.jpg",
+      "trial": 2,
+      "correct": 0.51172,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_006.jpg",
+      "trial": 0,
+      "correct": 0.48047,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_006.jpg",
+      "trial": 1,
+      "correct": 0.48047,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_006.jpg",
+      "trial": 2,
+      "correct": 0.51953,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_007.jpg",
+      "trial": 0,
+      "correct": 0.49609,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_007.jpg",
+      "trial": 1,
+      "correct": 0.53516,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_007.jpg",
+      "trial": 2,
+      "correct": 0.51562,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_009.jpg",
+      "trial": 0,
+      "correct": 0.50781,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_009.jpg",
+      "trial": 1,
+      "correct": 0.53516,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_009.jpg",
+      "trial": 2,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_010.jpg",
+      "trial": 0,
+      "correct": 0.52344,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_010.jpg",
+      "trial": 1,
+      "correct": 0.51953,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_010.jpg",
+      "trial": 2,
+      "correct": 0.50781,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_011.jpg",
+      "trial": 0,
+      "correct": 0.5,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_011.jpg",
+      "trial": 1,
+      "correct": 0.51953,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_011.jpg",
+      "trial": 2,
+      "correct": 0.50391,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_013.jpg",
+      "trial": 0,
+      "correct": 0.47266,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_013.jpg",
+      "trial": 1,
+      "correct": 0.50391,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_013.jpg",
+      "trial": 2,
+      "correct": 0.52734,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_015.jpg",
+      "trial": 0,
+      "correct": 0.45703,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_015.jpg",
+      "trial": 1,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_015.jpg",
+      "trial": 2,
+      "correct": 0.5625,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_016.jpg",
+      "trial": 0,
+      "correct": 0.53125,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_016.jpg",
+      "trial": 1,
+      "correct": 0.55469,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_016.jpg",
+      "trial": 2,
+      "correct": 0.50781,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_017.jpg",
+      "trial": 0,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_017.jpg",
+      "trial": 1,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_017.jpg",
+      "trial": 2,
+      "correct": 0.51172,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_019.jpg",
+      "trial": 0,
+      "correct": 0.48047,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_019.jpg",
+      "trial": 1,
+      "correct": 0.46094,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_019.jpg",
+      "trial": 2,
+      "correct": 0.54688,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_020.jpg",
+      "trial": 0,
+      "correct": 0.48438,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_020.jpg",
+      "trial": 1,
+      "correct": 0.52344,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_020.jpg",
+      "trial": 2,
+      "correct": 0.44531,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_023.jpg",
+      "trial": 0,
+      "correct": 0.46094,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_023.jpg",
+      "trial": 1,
+      "correct": 0.43359,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_023.jpg",
+      "trial": 2,
+      "correct": 0.51562,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_024.jpg",
+      "trial": 0,
+      "correct": 0.51562,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_024.jpg",
+      "trial": 1,
+      "correct": 0.50781,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_024.jpg",
+      "trial": 2,
+      "correct": 0.48438,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_026.jpg",
+      "trial": 0,
+      "correct": 0.45703,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_026.jpg",
+      "trial": 1,
+      "correct": 0.50391,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_026.jpg",
+      "trial": 2,
+      "correct": 0.53906,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_027.jpg",
+      "trial": 0,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_027.jpg",
+      "trial": 1,
+      "correct": 0.47656,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_027.jpg",
+      "trial": 2,
+      "correct": 0.51953,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_028.jpg",
+      "trial": 0,
+      "correct": 0.53125,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_028.jpg",
+      "trial": 1,
+      "correct": 0.53516,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_028.jpg",
+      "trial": 2,
+      "correct": 0.5,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_030.jpg",
+      "trial": 0,
+      "correct": 0.48828,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_030.jpg",
+      "trial": 1,
+      "correct": 0.47656,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_030.jpg",
+      "trial": 2,
+      "correct": 0.5,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_031.jpg",
+      "trial": 0,
+      "correct": 0.48047,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_031.jpg",
+      "trial": 1,
+      "correct": 0.45312,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_031.jpg",
+      "trial": 2,
+      "correct": 0.56641,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_032.jpg",
+      "trial": 0,
+      "correct": 0.44531,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_032.jpg",
+      "trial": 1,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_032.jpg",
+      "trial": 2,
+      "correct": 0.51172,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_033.jpg",
+      "trial": 0,
+      "correct": 0.5625,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_033.jpg",
+      "trial": 1,
+      "correct": 0.48438,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_033.jpg",
+      "trial": 2,
+      "correct": 0.54688,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_034.jpg",
+      "trial": 0,
+      "correct": 0.48438,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_034.jpg",
+      "trial": 1,
+      "correct": 0.50391,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_034.jpg",
+      "trial": 2,
+      "correct": 0.50781,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_036.jpg",
+      "trial": 0,
+      "correct": 0.52344,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_036.jpg",
+      "trial": 1,
+      "correct": 0.48047,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_036.jpg",
+      "trial": 2,
+      "correct": 0.53516,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_038.jpg",
+      "trial": 0,
+      "correct": 0.48047,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_038.jpg",
+      "trial": 1,
+      "correct": 0.49609,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_038.jpg",
+      "trial": 2,
+      "correct": 0.50781,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_039.jpg",
+      "trial": 0,
+      "correct": 0.58203,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_039.jpg",
+      "trial": 1,
+      "correct": 0.45703,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_039.jpg",
+      "trial": 2,
+      "correct": 0.5625,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_040.jpg",
+      "trial": 0,
+      "correct": 0.52734,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_040.jpg",
+      "trial": 1,
+      "correct": 0.47266,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_040.jpg",
+      "trial": 2,
+      "correct": 0.45312,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_041.jpg",
+      "trial": 0,
+      "correct": 0.47656,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_041.jpg",
+      "trial": 1,
+      "correct": 0.57422,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_041.jpg",
+      "trial": 2,
+      "correct": 0.48438,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_042.jpg",
+      "trial": 0,
+      "correct": 0.46875,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_042.jpg",
+      "trial": 1,
+      "correct": 0.50391,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_042.jpg",
+      "trial": 2,
+      "correct": 0.53906,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_043.jpg",
+      "trial": 0,
+      "correct": 0.52344,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_043.jpg",
+      "trial": 1,
+      "correct": 0.51562,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_043.jpg",
+      "trial": 2,
+      "correct": 0.47266,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_045.jpg",
+      "trial": 0,
+      "correct": 0.49219,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_045.jpg",
+      "trial": 1,
+      "correct": 0.51953,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_045.jpg",
+      "trial": 2,
+      "correct": 0.5,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_047.jpg",
+      "trial": 0,
+      "correct": 0.5,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_047.jpg",
+      "trial": 1,
+      "correct": 0.49609,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_047.jpg",
+      "trial": 2,
+      "correct": 0.51562,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_048.jpg",
+      "trial": 0,
+      "correct": 0.51562,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_048.jpg",
+      "trial": 1,
+      "correct": 0.48438,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_048.jpg",
+      "trial": 2,
+      "correct": 0.54688,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_049.jpg",
+      "trial": 0,
+      "correct": 0.48828,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_049.jpg",
+      "trial": 1,
+      "correct": 0.53516,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_049.jpg",
+      "trial": 2,
+      "correct": 0.49609,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_050.jpg",
+      "trial": 0,
+      "correct": 0.49609,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_050.jpg",
+      "trial": 1,
+      "correct": 0.46094,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_050.jpg",
+      "trial": 2,
+      "correct": 0.51953,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_051.jpg",
+      "trial": 0,
+      "correct": 0.57031,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_051.jpg",
+      "trial": 1,
+      "correct": 0.55469,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_051.jpg",
+      "trial": 2,
+      "correct": 0.53125,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_052.jpg",
+      "trial": 0,
+      "correct": 0.47266,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_052.jpg",
+      "trial": 1,
+      "correct": 0.55469,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    },
+    {
+      "photo": "heu_052.jpg",
+      "trial": 2,
+      "correct": 0.51172,
+      "tau_onebit": 0.64844,
+      "tau_bits": 0.71484,
+      "fp_onebit": false,
+      "fp_bits": false
+    }
+  ]
+}
